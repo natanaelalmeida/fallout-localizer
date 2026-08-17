@@ -1,0 +1,42 @@
+{
+  "schema": "fallout-localizer-localization-dataset-v1",
+  "selection": {
+    "language": "ENGLISH",
+    "domain": null,
+    "encoding": "cp1252"
+  },
+  "corpus_fingerprint_sha256": "eece4d817a8e0c6c9a5ab32627211ee1f71653c653666c5f47afee17faf2f73a",
+  "dataset_fingerprint_sha256": "e1fe6c855435d8f5f412430866496577265c317dbd7e3bdf27696b3a229cb468",
+  "summary": {
+    "files": 649,
+    "units": 31306,
+    "non_empty_units": 30009,
+    "empty_units": 1297,
+    "unique_non_empty_texts": 18701,
+    "exact_match_reusable_occurrences": 11308,
+    "exact_match_reuse_ratio": 0.37682028724715916,
+    "words": 181728,
+    "characters": 954614,
+    "groups": [
+      {
+        "domain": "DIALOG",
+        "units": 19155,
+        "non_empty_units": 19074,
+        "unique_non_empty_texts": 13521,
+        "exact_match_reusable_occurrences": 5553,
+        "exact_match_reuse_ratio": 0.2911292859389745,
+        "words": 134654
+      },
+      {
+        "domain": "GAME",
+        "units": 12151,
+        "non_empty_units": 10935,
+        "unique_non_empty_texts": 5287,
+        "exact_match_reusable_occurrences": 5648,
+        "exact_match_reuse_ratio": 0.516506630086877,
+        "words": 47074
+      }
+    ]
+  },
+  "scan_errors": []
+}

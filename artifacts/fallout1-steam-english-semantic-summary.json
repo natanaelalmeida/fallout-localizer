@@ -1,0 +1,252 @@
+{
+  "schema": "fallout-localizer-semantic-summary-v1",
+  "classifier_version": "semantic-rules-v1",
+  "dataset_fingerprint_sha256": "e1fe6c855435d8f5f412430866496577265c317dbd7e3bdf27696b3a229cb468",
+  "classification_fingerprint_sha256": "819267634e877622eccf9c7d4531e61bb7cfd3e5a0000246f748a2fa336595bd",
+  "summary": {
+    "units": 31306,
+    "policy_counts": {
+      "context_required": 19074,
+      "preserve": 140,
+      "review": 277,
+      "skip": 1297,
+      "translate": 10518
+    },
+    "translation_eligible_units": 29869,
+    "class_scoped_unique_texts": 18918,
+    "class_scoped_reusable_occurrences": 10951,
+    "class_scoped_reuse_ratio": 0.36663430312363987,
+    "semantic_classes": [
+      {
+        "semantic_class": "combat",
+        "units": 4554,
+        "non_empty_units": 4554,
+        "words": 19808,
+        "files": 2,
+        "policies": {
+          "translate": 4554
+        }
+      },
+      {
+        "semantic_class": "control_marker",
+        "units": 140,
+        "non_empty_units": 140,
+        "words": 140,
+        "files": 1,
+        "policies": {
+          "preserve": 140
+        }
+      },
+      {
+        "semantic_class": "dialogue",
+        "units": 19074,
+        "non_empty_units": 19074,
+        "words": 134654,
+        "files": 579,
+        "policies": {
+          "context_required": 19074
+        }
+      },
+      {
+        "semantic_class": "empty",
+        "units": 1297,
+        "non_empty_units": 0,
+        "words": 0,
+        "files": 41,
+        "policies": {
+          "skip": 1297
+        }
+      },
+      {
+        "semantic_class": "game_other",
+        "units": 277,
+        "non_empty_units": 277,
+        "words": 1185,
+        "files": 7,
+        "policies": {
+          "review": 277
+        }
+      },
+      {
+        "semantic_class": "map",
+        "units": 161,
+        "non_empty_units": 161,
+        "words": 287,
+        "files": 1,
+        "policies": {
+          "translate": 161
+        }
+      },
+      {
+        "semantic_class": "perk",
+        "units": 128,
+        "non_empty_units": 128,
+        "words": 1621,
+        "files": 1,
+        "policies": {
+          "translate": 128
+        }
+      },
+      {
+        "semantic_class": "pipboy",
+        "units": 896,
+        "non_empty_units": 896,
+        "words": 6357,
+        "files": 1,
+        "policies": {
+          "translate": 896
+        }
+      },
+      {
+        "semantic_class": "prototype_critter",
+        "units": 326,
+        "non_empty_units": 326,
+        "words": 525,
+        "files": 1,
+        "policies": {
+          "translate": 326
+        }
+      },
+      {
+        "semantic_class": "prototype_generic",
+        "units": 148,
+        "non_empty_units": 148,
+        "words": 628,
+        "files": 1,
+        "policies": {
+          "translate": 148
+        }
+      },
+      {
+        "semantic_class": "prototype_item",
+        "units": 473,
+        "non_empty_units": 473,
+        "words": 3284,
+        "files": 1,
+        "policies": {
+          "translate": 473
+        }
+      },
+      {
+        "semantic_class": "prototype_misc",
+        "units": 46,
+        "non_empty_units": 46,
+        "words": 78,
+        "files": 1,
+        "policies": {
+          "translate": 46
+        }
+      },
+      {
+        "semantic_class": "prototype_scenery",
+        "units": 1715,
+        "non_empty_units": 1715,
+        "words": 9030,
+        "files": 1,
+        "policies": {
+          "translate": 1715
+        }
+      },
+      {
+        "semantic_class": "prototype_tile",
+        "units": 504,
+        "non_empty_units": 504,
+        "words": 520,
+        "files": 1,
+        "policies": {
+          "translate": 504
+        }
+      },
+      {
+        "semantic_class": "prototype_wall",
+        "units": 1176,
+        "non_empty_units": 1176,
+        "words": 1419,
+        "files": 1,
+        "policies": {
+          "translate": 1176
+        }
+      },
+      {
+        "semantic_class": "script",
+        "units": 3,
+        "non_empty_units": 3,
+        "words": 7,
+        "files": 1,
+        "policies": {
+          "translate": 3
+        }
+      },
+      {
+        "semantic_class": "skill",
+        "units": 82,
+        "non_empty_units": 82,
+        "words": 537,
+        "files": 1,
+        "policies": {
+          "translate": 82
+        }
+      },
+      {
+        "semantic_class": "skilldex",
+        "units": 10,
+        "non_empty_units": 10,
+        "words": 11,
+        "files": 1,
+        "policies": {
+          "translate": 10
+        }
+      },
+      {
+        "semantic_class": "stat",
+        "units": 96,
+        "non_empty_units": 96,
+        "words": 599,
+        "files": 1,
+        "policies": {
+          "translate": 96
+        }
+      },
+      {
+        "semantic_class": "trait",
+        "units": 32,
+        "non_empty_units": 32,
+        "words": 450,
+        "files": 1,
+        "policies": {
+          "translate": 32
+        }
+      },
+      {
+        "semantic_class": "ui_system",
+        "units": 119,
+        "non_empty_units": 119,
+        "words": 511,
+        "files": 2,
+        "policies": {
+          "translate": 119
+        }
+      },
+      {
+        "semantic_class": "world_map",
+        "units": 49,
+        "non_empty_units": 49,
+        "words": 77,
+        "files": 1,
+        "policies": {
+          "translate": 49
+        }
+      }
+    ],
+    "unknown_game_files": [
+      "TEXT/ENGLISH/GAME/DBOX.MSG",
+      "TEXT/ENGLISH/GAME/EDITOR.MSG",
+      "TEXT/ENGLISH/GAME/INTRFACE.MSG",
+      "TEXT/ENGLISH/GAME/INVENTRY.MSG",
+      "TEXT/ENGLISH/GAME/ITEM.MSG",
+      "TEXT/ENGLISH/GAME/MISC.MSG",
+      "TEXT/ENGLISH/GAME/OPTIONS.MSG"
+    ],
+    "unknown_game_units": 277
+  }
+}
